@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gesture To Melody</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=EB+Garamond:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Original Gesture To Melody System</p>
+        <h1>Draw a motion, hear a quiet phrase answer.</h1>
+        <p class="intro">
+          This version is inspired by the mood of the local `reference.mp3`:
+          spacious, soft, and reflective. Press start, then simply move through
+          the field. Motion is captured automatically, and a short original
+          melody plays after you pause or leave the field.
+        </p>
+        <div class="controls">
+          <button id="toggleButton" class="primary-button">Start Audio</button>
+          <div class="status-panel">
+            <span class="status-label">State</span>
+            <strong id="statusText">Sleeping</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="instrument-panel">
+        <div class="instrument-frame">
+          <div id="playfield" class="playfield" aria-label="Gesture capture field">
+            <div class="grid"></div>
+            <div id="gestureTrail" class="gesture-trail"></div>
+            <div id="cursorAura" class="cursor-aura"></div>
+            <div id="cursorOrb" class="cursor-orb"></div>
+            <div class="playfield-copy">
+              <span>Lower center</span>
+              <span>Brighter / lighter</span>
+            </div>
+          </div>
+
+          <aside class="readout">
+            <div class="readout-card">
+              <span class="readout-label">Center</span>
+              <strong id="noteValue">C4</strong>
+            </div>
+            <div class="readout-card">
+              <span class="readout-label">Tone</span>
+              <strong id="timbreValue">Warm</strong>
+            </div>
+            <div class="readout-card">
+              <span class="readout-label">Motion</span>
+              <strong id="energyValue">Still</strong>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
